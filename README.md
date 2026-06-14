@@ -223,11 +223,6 @@ Step 5 → Download your summary as a PDF
 
 ---
 
-## 👩‍💻 Author
-
-**Divyanshi Rana**
-B.Tech Computer Science & Engineering (AI/ML)
-IIMT College of Engineering, Greater Noida, Uttar Pradesh
 
 ---
 
